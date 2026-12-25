@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tejas Chaudhari, full-stack web developer. Explore Vidly, ExamEdge and my experience at Udaan Scholars.">
+<title>Tejas Chaudhari — Full-stack web developer</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="art.js"></script>
+<script defer src="resume-download.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="#top"><svg width="42" height="42" viewBox="-22 -22 44 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle r="14"/><ellipse rx="22" ry="7" transform="rotate(-35)"/><path fill="currentColor" stroke="none" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10"/></svg>Tejas C.</a>
+<button class="menu" aria-expanded="false" aria-controls="links">Menu</button><nav id="links" aria-label="Main"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">Experience</a><a href="#resume">Résumé</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+<div class="progress" aria-hidden="true"></div></header>
+<main id="main">
+<section class="hero" aria-label="Introduction">
+
+<div class="intro">
+<div class="label"><i></i>Full-stack web developer</div>
+<h1>Tejas<br><span>Chaudhari.</span></h1>
+<p>Full Stack Developer passionate about building scalable web applications and solving real-world problems. Experienced in developing end-to-end products using React.js, TypeScript, Node.js, Express.js and MongoDB.</p>
+<div class="availability">Open to SDE / Full Stack Opportunities</div>
+<div class="actions"><a class="primary" href="#work">View projects ↓</a><a class="textlink" href="resume.pdf" download="C2K23156_TejasChaudhari_Resume.pdf">Download résumé ↓</a></div>
+<div class="social"><a href="https://github.com/myaccounton">GitHub ↗</a><a href="https://linkedin.com/in/tejas-chaudhari-09630b349">LinkedIn ↗</a><a href="#contact">Get in touch ↗</a></div>
+</div>
+<figure>
+<canvas id="form" aria-hidden="true"></canvas>
+
+</figure>
+</section>
+<section id="work">
+<div class="label">02 / Neon District</div><h2>Selected work</h2>
+
+<div class="grid">
+<article id="vidly">
+<button class="zoom" aria-label="Enlarge Vidly screenshot"><img loading="lazy" src="movies.png" alt="Vidly movie catalog with genre filters, rental rates and stock counts"></button>
+<div class="gallery" role="group" aria-label="Vidly screenshots">
+<button data-src="movies.png" data-alt="Vidly movie catalog with genre filters, rental rates and stock counts" aria-pressed="true">Movie catalog</button>
+<button data-src="vidlogin.png" data-alt="Vidly sign-in page" aria-pressed="false">Sign in</button></div>
+<h3>Vidly</h3><div class="tech">React · Node.js · Express · MongoDB</div><p>A movie rental system that tracks stock, calculates fees and handles returns.</p>
+<details>
+    <summary>Read case study</summary>
+    <h4>Problem Statement:</h4>
+    <p>Managing movie rentals, tracking available copies, maintaining customer records, and handling returns manually can be difficult and error-prone.</p>
+    <h4>Solution / Implementation:</h4>
+    <p>Built a movie rental management system with movie catalog management, customer records, rental tracking, automatic stock updates, and return handling.</p>
+  </details>
+<div class="sources"><a href="https://github.com/myaccounton/Vidly-Project">GitHub ↗</a><a href="https://vidly-frontend-vhim.onrender.com/">Live demo ↗</a></div>
+</article>
+<article id="examedge">
+<button class="zoom" aria-label="Enlarge ExamEdge screenshot"><img loading="lazy" src="student.png" alt="ExamEdge demo student dashboard with test selection and analytics controls"></button>
+<div class="gallery" role="group" aria-label="ExamEdge screenshots">
+<button data-src="student.png" data-alt="ExamEdge demo student dashboard with test selection and analytics controls" aria-pressed="true">Student dashboard</button>
+<button data-src="examedge.png" data-alt="ExamEdge sign-in page" aria-pressed="false">Sign in</button></div>
+<h3>ExamEdge</h3><div class="tech">React · Node.js · Express · MongoDB</div><p>An exam platform where students take tests and review results, and administrators manage questions.</p>
+<details>
+    <summary>Read case study</summary>
+    <h4>Problem Statement:</h4>
+    <p>Students need a centralized platform to attempt online tests and track performance, while administrators need secure exam and question management.</p>
+    <h4>Solution / Implementation:</h4>
+    <p>Built an online examination platform with timed tests, automated evaluation, performance analytics, and JWT-based authentication with role-based access control.</p>
+  </details>
+<div class="sources"><a href="https://github.com/myaccounton/ExamEdge-Competitive-Exam-Test-Preparation-Platform">GitHub ↗</a></div>
+</article>
+<article id="airsense">
+  <button class="zoom" aria-label="Enlarge AirSense-AI screenshot">
+    <img loading="lazy" src="airsense-dashboard.png" alt="AirSense-AI dashboard showing AQI, weather and pollutant levels for a predefined Delhi scenario">
+  </button>
+  <div class="gallery" role="group" aria-label="AirSense-AI screenshots">
+    <button data-src="airsense-dashboard.png" data-alt="AirSense-AI dashboard showing AQI, weather and pollutant levels for a predefined Delhi scenario" aria-pressed="true">Dashboard</button>
+    <button data-src="airsense-cities.png" data-alt="AirSense-AI city search and ten available city scenarios" aria-pressed="false">City selection</button>
+  </div>
+  <h3>AirSense-AI</h3>
+  <div class="category">AI &amp; Environmental Intelligence</div>
+  <div class="tech">React.js · Node.js · Express.js · Groq API · Llama 3</div>
+  <p>An AI-powered environmental intelligence platform that analyzes urban air-quality scenarios and generates pollution insights, root-cause analysis, and actionable recommendations.</p>
+  <details>
+    <summary>Read case study</summary>
+    <h4>Problem Statement:</h4>
+    <p>Understanding air pollution patterns and identifying pollution sources can be challenging without intelligent analysis of environmental data.</p>
+    <h4>Solution / Implementation:</h4>
+    <p>Built an AI-powered air-quality analysis platform using Groq API and Llama 3 to analyze environmental scenarios, generate pollution insights, and provide actionable recommendations.</p>
+  </details>
+  <div class="sources"><a href="https://github.com/myaccounton/AirSense-AI">GitHub ↗</a></div>
+</article>
+</div>
+</section>
+<section id="skills">
+<div class="label">03 / Orbital Lab</div><h2>Technical skills</h2>
+<div class="stack">
+<div class="skill-list" role="group" aria-label="Explore skills by category">
+<button aria-pressed="true"><strong>Frontend</strong><span>React.js · TypeScript · JavaScript · HTML · CSS</span></button>
+<button aria-pressed="false"><strong>Backend</strong><span>Node.js · Express · REST APIs · JWT</span></button>
+<button aria-pressed="false"><strong>Databases</strong><span>MongoDB · MySQL</span></button>
+<button aria-pressed="false"><strong>Languages & tools</strong><span>C++ · Python · Git · GitHub · Postman · Cloudinary</span></button>
+</div>
+<div id="example" aria-live="polite"></div></div>
+</section>
+<section id="about"><div><div class="label">04 / Solar Range</div><h2>Experience &amp;<br> education</h2></div><div class="bio">
+<div class="event"><time>June – September 2026</time><h3>Udaan Scholars</h3><strong>Full Stack Web Developer Intern · Remote</strong>
+<ul><li>Built a content management system for colleges, courses and scholarships.</li><li>Developed admissions and counselling dashboards with search and filtering.</li><li>Integrated Cloudinary for media uploads and Meta Pixel and Conversions API for tracking.</li><li>Added dynamic metadata and structured data for search engines.</li></ul>
+<p class="intern-stack">React.js | TypeScript | Node.js | Express.js | MongoDB | Cloudinary</p></div>
+<div class="event"><time>2023 – 2027</time><h3>Pune Institute of Computer Technology</h3><p>BE in Computer Engineering · CGPA 8.3/10</p></div></div></section>
+<section id="resume" aria-labelledby="resume-title">
+<div class="resume-info">
+<div class="label">05 / Lunar Archive</div>
+<h2 id="resume-title">Résumé</h2>
+<p>Tejas Chaudhari · PDF · 1 page</p>
+<ul class="highlights" aria-label="Résumé highlights">
+<li>Full Stack Web Developer Intern at Udaan Scholars · June–September 2026</li>
+<li>B.E. in Computer Engineering at PICT · 2023–2027</li>
+<li>React.js, TypeScript, Node.js and MongoDB</li>
+<li>Full-stack projects including Vidly and ExamEdge</li>
+</ul>
+<div class="actions" id="resume-links">
+<a class="primary" href="resume.pdf" target="_blank" rel="noopener" aria-label="Open PDF in a new tab">Open PDF ↗</a>
+<a class="textlink" href="resume.pdf" download="C2K23156_TejasChaudhari_Resume.pdf">Download PDF ↓</a>
+</div>
+</div>
+</section>
+<section id="contact"><div class="label">06 / Signal Bay</div><h2>Get in touch<span>.</span></h2>
+
+<a class="textlink" href="mailto:tejasgchaudhari@gmail.com">tejasgchaudhari@gmail.com <span aria-hidden="true">↗</span></a>
+<a class="textlink" href="https://github.com/myaccounton">GitHub ↗</a>
+<a class="textlink" href="https://linkedin.com/in/tejas-chaudhari-09630b349">LinkedIn ↗</a>
+</section>
+</main>
+<footer>Tejas Chaudhari <a href="#top">Back to top ↑</a></footer>
+<div class="deck" role="group" aria-label="Story controls" hidden>
+<button id="collapse" aria-label="Collapse story controls" aria-expanded="true">−</button>
+<button id="prev" aria-label="Previous chapter">←</button>
+<div class="readout"><span id="world"></span><div id="track"></div></div>
+<button id="next" aria-label="Next chapter">→</button>
+<button id="motion" aria-label="Pause animation"></button>
+</div>
+<dialog aria-label="Project screenshot"><button autofocus aria-label="Close screenshot">×</button><img alt=""></dialog>
+</body></html>
+
+
