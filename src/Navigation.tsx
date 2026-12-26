@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Orbit, ArrowLeft, ArrowRight, Minus, Plus } from 'lucide-react'
-const chapters = ['Home', 'Projects', 'Skills', 'Experience', 'Résumé', 'Contact']
+const chapters = ['Home', 'Projects', 'Skills', 'Experience', 'Resume', 'Contact']
 const targets = ['top', 'work', 'skills', 'about', 'resume', 'contact']
 
 export function Header({ active }: { active: number }) {

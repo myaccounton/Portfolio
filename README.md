@@ -1,6 +1,6 @@
 # Tejas Chaudhari · Developer portfolio
 
-[View the live portfolio](https://myaccounton.github.io/Portfolio/) · [Open the résumé](https://myaccounton.github.io/Portfolio/resume.pdf) · [Deployment history](https://github.com/myaccounton/Portfolio/actions/workflows/pages.yml)
+[View the live portfolio](https://myaccounton.github.io/Portfolio/) · [Open the resume](https://myaccounton.github.io/Portfolio/resume.pdf) · [Deployment history](https://github.com/myaccounton/Portfolio/actions/workflows/pages.yml)
 
 A six-chapter portfolio built with React, TypeScript and Vite. Scroll through the black hole to explore project case studies, technical skills, experience, education and contact details.
 
@@ -28,10 +28,10 @@ Open the local URL printed by Vite. Run `npm run build` to type-check and build 
 ## Implementation
 
 - [Project and skill data](src/data.ts) feeds reusable React cards, galleries and case studies.
-- [Portfolio chapters](src/Chapters.tsx) contain the introduction, experience, résumé and contact details.
+- [Portfolio chapters](src/Chapters.tsx) contain the introduction, experience, resume and contact details.
 - [Canvas scenes](src/worlds.ts) use scroll position and pointer movement. The [Three.js skills scene](src/OrbitalLab.tsx) loads on demand through React Three Fiber, with a Canvas fallback.
 - Tailwind CSS, custom CSS and Framer Motion handle layout and transitions. Visitors can navigate by keyboard, pause motion or use their system reduced-motion preference.
-- [Public assets](public/) include the original screenshots and the PDF used by both résumé links.
+- [Public assets](public/) include the original screenshots and the PDF used by both resume links.
 
 ## Publishing
 

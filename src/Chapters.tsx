@@ -21,7 +21,7 @@ export function Home() {
             View projects ↓
           </a>
           <a className="textlink" href="resume.pdf" download="C2K23156_TejasChaudhari_Resume.pdf">
-            Download résumé ↓
+            Download Resume ↓
           </a>
         </div>
         <div className="social">
@@ -82,9 +82,9 @@ export function Resume() {
       <canvas className="land" aria-hidden="true" />
       <div className="resume-info">
         <div className="label">05 / Lunar Archive</div>
-        <h2 id="resume-title">Résumé</h2>
+        <h2 id="resume-title">Resume</h2>
         <p>Tejas Chaudhari · PDF · 1 page</p>
-        <ul className="highlights" aria-label="Résumé highlights">
+        <ul className="highlights" aria-label="Resume highlights">
           <li>Full Stack Web Developer Intern at Udaan Scholars · June–September 2026</li>
           <li>B.E. in Computer Engineering at PICT · 2023–2027</li>
           <li>React.js, TypeScript, Node.js and MongoDB</li>
