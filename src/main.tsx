@@ -40,6 +40,7 @@ function App() {
     <MotionConfig reducedMotion="user">
       <Header active={active} />
       <main id="main">
+        <canvas id="passage" aria-hidden="true" hidden />
         <Home />
         <Work onZoom={setZoomed} animate={playing} />
         <Skills skill={skill} select={select} playing={animate} ready={ready} fallback={fallback} />

@@ -1,3 +1,5 @@
+import { createPassage } from './passage'
+
 export function createWorlds(onChapter: (index: number) => void) {
   const abort = new AbortController()
   const { signal } = abort
@@ -447,7 +449,10 @@ export function createWorlds(onChapter: (index: number) => void) {
     return paint
   })
   const progress = document.querySelector<HTMLElement>('.progress')!
+  const renderPassage = createPassage(document.querySelector<HTMLCanvasElement>('#passage')!)
   function update() {
+    let boundary = ''
+    let boundaryY = 0
     progress.style.transform =
       'scaleX(' + scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) + ')'
     // Move only scenery through depth. Text stays fixed to the document.
@@ -456,6 +461,17 @@ export function createWorlds(onChapter: (index: number) => void) {
       if (chapter === chapters[0]) {
         travel(box)
         continue
+      }
+      if (
+        playing &&
+        !reduce.matches &&
+        chapter.id !== 'work' &&
+        box.top > innerHeight * 0.2 &&
+        box.top < innerHeight * 0.98 &&
+        Math.abs(box.top - innerHeight * 0.59) < Math.abs(boundaryY - innerHeight * 0.59)
+      ) {
+        boundary = chapter.id
+        boundaryY = box.top
       }
       if (box.bottom < 0 || box.top > innerHeight) continue
       const offset =
@@ -470,6 +486,7 @@ export function createWorlds(onChapter: (index: number) => void) {
         offset * 8 +
         'deg)'
     }
+    renderPassage(boundary, boundaryY)
     let active = 0
     chapters.forEach((s, i) => {
       if (s.getBoundingClientRect().top <= innerHeight * 0.38) active = i

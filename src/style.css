@@ -849,3 +849,21 @@ main {
     transform: none;
   }
 }
+
+main {
+  isolation: isolate;
+}
+#passage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  mask-image: linear-gradient(transparent, black 20%, black 78%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  #passage {
+    display: none;
+  }
+}
